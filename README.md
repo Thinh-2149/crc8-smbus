@@ -1,6 +1,6 @@
-# CRC-8 Encoder & Checker in SystemVerilog
+# CRC-8/SMBus Encoder & Checker
 
-[Open the interactive lab](https://thinh-2149.github.io/systemverilog-crc8-sm-bus/)
+[Open the interactive lab](https://thinh-2149.github.io/crc8-smbus/)
 
 CRC-8/SMBUS polynomial 0x07, init 0x00, MSB first, no reflection, no final XOR. Clock enabled bytes in order. crc_match compares the current register with expected_crc.
 
@@ -46,4 +46,4 @@ yosys -p 'read_verilog -sv rtl.sv; synth -top circuit; check -assert; stat'
 node build.cjs
 ```
 
-Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/systemverilog-crc8-sm-bus/actions/runs/46258925867).
+Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/crc8-smbus/actions/runs/46258925867).
